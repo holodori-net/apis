@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.7.0](https://github.com/holodori-net/apis/compare/v0.6.0...v0.7.0) (2026-12-04)
+
+### Features
+
+* **protos:** sync Android contract 1.3.1 (1795686214) ([84a7111](https://github.com/holodori-net/apis/commit/84a71116e2c4b30cfe277dee779cc3f25be95a7d))
+
 ## [0.6.0](https://github.com/holodori-net/apis/compare/v0.5.1...v0.6.0) (2026-11-24)
 
 ### Features
