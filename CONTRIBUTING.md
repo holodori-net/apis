@@ -21,13 +21,19 @@ pnpm protos:generate
 pnpm protos:check
 ```
 
-The `Sync protobuf contracts` workflow runs when `android-protos` publishes a
-new descriptor. It also supports manual runs with an optional `source_ref`.
-The workflow syncs the descriptor and source metadata, regenerates TypeScript
-contracts, and runs `pnpm validate` before creating or updating the sync PR.
-The PR must be merged separately; a successful upstream notification does not
-mean the contract has reached `main`. New high-level service methods and their
-request policies are implemented separately from generated messages.
+The `Sync protobuf contracts` workflow runs when the publisher of
+`android-protos` sends the `android-protos-published` repository dispatch,
+which it does only when the published descriptor differs from
+`proto/descriptor-set.pb` here. It also supports manual runs with an optional
+`source_ref`. The workflow syncs the descriptor and source metadata,
+regenerates TypeScript contracts, and runs `pnpm validate` before creating or
+updating the sync PR. It then merges the PR and dispatches `CI and release` on
+`main`, because merges made with the workflow's `GITHUB_TOKEN` start no other
+workflow; that run validates `main` again and releases the `feat` commit as a
+new minor version. Running `CI and release` by hand with a blank
+`republish_tag` does the same for the current `main`. New high-level service
+methods and their request policies are implemented separately from generated
+messages.
 
 Generated files under `src/protos/gen/` must not be edited directly. Add a new
 API descriptor root to `scripts/generate-protos.mjs` when implementing a domain
