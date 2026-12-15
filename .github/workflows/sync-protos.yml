@@ -15,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
+  actions: write
   contents: write
   pull-requests: write
 
@@ -154,3 +155,15 @@ jobs:
           else
             gh pr create --base main --head "$branch" --title "$title" --body-file "$body_file"
           fi
+
+      # The snapshot passed pnpm validate above, so the pull request merges
+      # right away. Pushes made with GITHUB_TOKEN start no workflow, so the
+      # release workflow is dispatched on main, where it validates again.
+      - name: Merge and release
+        if: steps.sync.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          gh pr merge automation/sync-protos --merge --match-head-commit "$(git rev-parse HEAD)"
+          gh workflow run ci-release.yml --ref main

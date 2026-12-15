@@ -8,8 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       republish_tag:
-        description: Existing vX.Y.Z tag to republish after a registry failure
-        required: true
+        description: Existing vX.Y.Z tag to republish after a registry failure (blank validates and releases main)
+        required: false
+        default: ""
         type: string
 
 concurrency:
@@ -21,7 +22,7 @@ permissions:
 
 jobs:
   validate:
-    if: github.event_name != 'workflow_dispatch'
+    if: github.event_name != 'workflow_dispatch' || inputs.republish_tag == ''
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -42,7 +43,12 @@ jobs:
         run: pnpm validate
 
   release:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    # A dispatch without a tag releases main: the contract sync merges with
+    # GITHUB_TOKEN, whose pushes start no workflow, and dispatches this one.
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' ||
+      (github.event_name == 'workflow_dispatch' && inputs.republish_tag == ''))
     needs: validate
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -86,7 +92,7 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   republish:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' && inputs.republish_tag != ''
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
