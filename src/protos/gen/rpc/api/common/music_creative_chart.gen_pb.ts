@@ -6,10 +6,6 @@ import type { GenFile, GenMessage } from "@bufbuild/protobuf/codegenv2";
 import { fileDesc, messageDesc } from "@bufbuild/protobuf/codegenv2";
 import { file_buf_validate_validate } from "../../../buf/validate/validate_pb.js";
 import { file_entity_master_options_master } from "../../../entity/master/options/master_pb.js";
-import type { LiveResultType } from "../../../enums/live_result_type.gen_pb.js";
-import { file_enums_live_result_type_gen } from "../../../enums/live_result_type.gen_pb.js";
-import type { MusicCreativeChartPublishType } from "../../../enums/music_creative_chart_publish_type.gen_pb.js";
-import { file_enums_music_creative_chart_publish_type_gen } from "../../../enums/music_creative_chart_publish_type.gen_pb.js";
 import type { MusicCreativeChartTextSearchType } from "../../../enums/music_creative_chart_text_search_type.gen_pb.js";
 import { file_enums_music_creative_chart_text_search_type_gen } from "../../../enums/music_creative_chart_text_search_type.gen_pb.js";
 import type { MusicCreativeChartType } from "../../../enums/music_creative_chart_type.gen_pb.js";
@@ -24,136 +20,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file rpc/api/common/music_creative_chart.gen.proto.
  */
 export const file_rpc_api_common_music_creative_chart_gen: GenFile = /*@__PURE__*/
-  fileDesc("Ci1ycGMvYXBpL2NvbW1vbi9tdXNpY19jcmVhdGl2ZV9jaGFydC5nZW4ucHJvdG8SDnJwYy5hcGkuY29tbW9uIvQEChZNdXNpY0NyZWF0aXZlQ2hhcnRJbmZvEh8KF211c2ljX2NyZWF0aXZlX2NoYXJ0X2lkGAEgASgJEh4KCG11c2ljX2lkGAIgASgJQgya9BgITXVzaWM6aWQSGQoRY3JlYXRvcl91c2VyX25hbWUYAyABKAkSEwoLaXNfZmF2b3JpdGUYBCABKAgSDQoFdGl0bGUYBSABKAkSGwoTdGh1bWJuYWlsX2ltYWdlX3VybBgGIAEoCRIYChBkaWZmaWN1bHR5X3ZhbHVlGAcgASgFEjIKC2NoYXJ0X3R5cGVzGAggAygOMh0uZW51bXMuTXVzaWNDcmVhdGl2ZUNoYXJ0VHlwZRJCChxtdXNpY19jcmVhdGl2ZV9jaGFydF90YWdfaWRzGAkgAygJQhya9BgYTXVzaWNDcmVhdGl2ZUNoYXJ0VGFnOmlkEh0KFWZ1bGxfY29tYm9fbm90ZV9jb3VudBgKIAEoBRIZChFub3JtYWxfbm90ZV9jb3VudBgLIAEoBRIYChBmbGlja19ub3RlX2NvdW50GAwgASgFEhcKD2xvbmdfbm90ZV9jb3VudBgNIAEoBRISCgpsaWtlX2NvdW50GA4gASgDEhIKCnBsYXlfY291bnQYDyABKAMSOgoMcHVibGlzaF90eXBlGBAgASgOMiQuZW51bXMuTXVzaWNDcmVhdGl2ZUNoYXJ0UHVibGlzaFR5cGUSLwoQbGl2ZV9yZXN1bHRfdHlwZRgRIAEoDjIVLmVudW1zLkxpdmVSZXN1bHRUeXBlEhkKEXByZXZpZXdfaW1hZ2VfdXJsGBIgASgJEg4KBmlzX293bhgTIAEoCCKCAQojTXVzaWNDcmVhdGl2ZUNoYXJ0SW5mb011c2ljR3JvdXBpbmcSHgoIbXVzaWNfaWQYASABKAlCDJr0GAhNdXNpYzppZBI7CgtjaGFydF9pbmZvcxgCIAMoCzImLnJwYy5hcGkuY29tbW9uLk11c2ljQ3JlYXRpdmVDaGFydEluZm8iigEKHU11c2ljQ3JlYXRpdmVDaGFydENyZWF0b3JJbmZvEjAKCXVzZXJfaW5mbxgBIAEoCzIdLnJwYy5hcGkuY29tbW9uLkJhc2ljVXNlckluZm8SHQoVcHVibGlzaGVkX2NoYXJ0X2NvdW50GAIgASgDEhgKEHRvdGFsX2xpa2VfY291bnQYAyABKAMi5AQKIU11c2ljQ3JlYXRpdmVDaGFydFNlYXJjaFBhcmFtZXRlchIbChNpc19zZWFyY2hfYWxsX211c2ljGAEgASgIEh8KCW11c2ljX2lkcxgCIAMoCUIMmvQYCE11c2ljOmlkEh0KFWlzX3F1b3RlX2FsbG93ZWRfb25seRgDIAEoCBI/ChNyZXNldF9pbnRlcnZhbF90eXBlGAQgASgOMhguZW51bXMuUmVzZXRJbnRlcnZhbFR5cGVCCLpIBYIBAhABElUKEXRleHRfc2VhcmNoX3R5cGVzGAUgAygOMicuZW51bXMuTXVzaWNDcmVhdGl2ZUNoYXJ0VGV4dFNlYXJjaFR5cGVCEbpIDpIBCxgBIgeCAQQQASAAEhMKC3NlYXJjaF90ZXh0GAYgASgJEiYKFWRpZmZpY3VsdHlfdmFsdWVfZnJvbRgHIAEoBUIHukgEGgIoABIkChNkaWZmaWN1bHR5X3ZhbHVlX3RvGAggASgFQge6SAQaAigAEkUKC2NoYXJ0X3R5cGVzGAkgAygOMh0uZW51bXMuTXVzaWNDcmVhdGl2ZUNoYXJ0VHlwZUIRukgOkgELGAEiB4IBBBABIAASUAocbXVzaWNfY3JlYXRpdmVfY2hhcnRfdGFnX2lkcxgKIAMoCUIqukgLkgEIGAEiBHICIAGa9BgYTXVzaWNDcmVhdGl2ZUNoYXJ0VGFnOmlkEk4KFGV4Y2x1ZGVkX2NoYXJ0X3R5cGVzGAsgAygOMh0uZW51bXMuTXVzaWNDcmVhdGl2ZUNoYXJ0VHlwZUIRukgOkgELGAEiB4IBBBABIABCXFo5Z2l0aHViLmNvbS9xdWEtdmlzaW9uL3Zpc2lvbi1zZXJ2ZXIvcGtnL3BiL3JwYy9jb21tb25fYXBpqgIeVmlzaW9uLkNvbW1vbi5Qcm90by5BcGkuQ29tbW9uYgZwcm90bzM", [file_buf_validate_validate, file_entity_master_options_master, file_enums_live_result_type_gen, file_enums_music_creative_chart_publish_type_gen, file_enums_music_creative_chart_text_search_type_gen, file_enums_music_creative_chart_type_gen, file_enums_reset_interval_type_gen, file_rpc_api_common_profile_gen]);
-
-/**
- * @generated from message rpc.api.common.MusicCreativeChartInfo
- */
-export type MusicCreativeChartInfo = Message<"rpc.api.common.MusicCreativeChartInfo"> & {
-  /**
-   * @generated from field: string music_creative_chart_id = 1;
-   */
-  musicCreativeChartId: string;
-
-  /**
-   * @generated from field: string music_id = 2;
-   */
-  musicId: string;
-
-  /**
-   * @generated from field: string creator_user_name = 3;
-   */
-  creatorUserName: string;
-
-  /**
-   * @generated from field: bool is_favorite = 4;
-   */
-  isFavorite: boolean;
-
-  /**
-   * @generated from field: string title = 5;
-   */
-  title: string;
-
-  /**
-   * @generated from field: string thumbnail_image_url = 6;
-   */
-  thumbnailImageUrl: string;
-
-  /**
-   * @generated from field: int32 difficulty_value = 7;
-   */
-  difficultyValue: number;
-
-  /**
-   * @generated from field: repeated enums.MusicCreativeChartType chart_types = 8;
-   */
-  chartTypes: MusicCreativeChartType[];
-
-  /**
-   * @generated from field: repeated string music_creative_chart_tag_ids = 9;
-   */
-  musicCreativeChartTagIds: string[];
-
-  /**
-   * @generated from field: int32 full_combo_note_count = 10;
-   */
-  fullComboNoteCount: number;
-
-  /**
-   * @generated from field: int32 normal_note_count = 11;
-   */
-  normalNoteCount: number;
-
-  /**
-   * @generated from field: int32 flick_note_count = 12;
-   */
-  flickNoteCount: number;
-
-  /**
-   * @generated from field: int32 long_note_count = 13;
-   */
-  longNoteCount: number;
-
-  /**
-   * @generated from field: int64 like_count = 14;
-   */
-  likeCount: bigint;
-
-  /**
-   * @generated from field: int64 play_count = 15;
-   */
-  playCount: bigint;
-
-  /**
-   * @generated from field: enums.MusicCreativeChartPublishType publish_type = 16;
-   */
-  publishType: MusicCreativeChartPublishType;
-
-  /**
-   * @generated from field: enums.LiveResultType live_result_type = 17;
-   */
-  liveResultType: LiveResultType;
-
-  /**
-   * @generated from field: string preview_image_url = 18;
-   */
-  previewImageUrl: string;
-
-  /**
-   * @generated from field: bool is_own = 19;
-   */
-  isOwn: boolean;
-};
-
-/**
- * Describes the message rpc.api.common.MusicCreativeChartInfo.
- * Use `create(MusicCreativeChartInfoSchema)` to create a new message.
- */
-export const MusicCreativeChartInfoSchema: GenMessage<MusicCreativeChartInfo> = /*@__PURE__*/
-  messageDesc(file_rpc_api_common_music_creative_chart_gen, 0);
-
-/**
- * @generated from message rpc.api.common.MusicCreativeChartInfoMusicGrouping
- */
-export type MusicCreativeChartInfoMusicGrouping = Message<"rpc.api.common.MusicCreativeChartInfoMusicGrouping"> & {
-  /**
-   * @generated from field: string music_id = 1;
-   */
-  musicId: string;
-
-  /**
-   * @generated from field: repeated rpc.api.common.MusicCreativeChartInfo chart_infos = 2;
-   */
-  chartInfos: MusicCreativeChartInfo[];
-};
-
-/**
- * Describes the message rpc.api.common.MusicCreativeChartInfoMusicGrouping.
- * Use `create(MusicCreativeChartInfoMusicGroupingSchema)` to create a new message.
- */
-export const MusicCreativeChartInfoMusicGroupingSchema: GenMessage<MusicCreativeChartInfoMusicGrouping> = /*@__PURE__*/
-  messageDesc(file_rpc_api_common_music_creative_chart_gen, 1);
+  fileDesc("Ci1ycGMvYXBpL2NvbW1vbi9tdXNpY19jcmVhdGl2ZV9jaGFydC5nZW4ucHJvdG8SDnJwYy5hcGkuY29tbW9uIooBCh1NdXNpY0NyZWF0aXZlQ2hhcnRDcmVhdG9ySW5mbxIwCgl1c2VyX2luZm8YASABKAsyHS5ycGMuYXBpLmNvbW1vbi5CYXNpY1VzZXJJbmZvEh0KFXB1Ymxpc2hlZF9jaGFydF9jb3VudBgCIAEoAxIYChB0b3RhbF9saWtlX2NvdW50GAMgASgDIpkFCiFNdXNpY0NyZWF0aXZlQ2hhcnRTZWFyY2hQYXJhbWV0ZXISGwoTaXNfc2VhcmNoX2FsbF9tdXNpYxgBIAEoCBIfCgltdXNpY19pZHMYAiADKAlCDJr0GAhNdXNpYzppZBIdChVpc19xdW90ZV9hbGxvd2VkX29ubHkYAyABKAgSPwoTcmVzZXRfaW50ZXJ2YWxfdHlwZRgEIAEoDjIYLmVudW1zLlJlc2V0SW50ZXJ2YWxUeXBlQgi6SAWCAQIQARJVChF0ZXh0X3NlYXJjaF90eXBlcxgFIAMoDjInLmVudW1zLk11c2ljQ3JlYXRpdmVDaGFydFRleHRTZWFyY2hUeXBlQhG6SA6SAQsYASIHggEEEAEgABITCgtzZWFyY2hfdGV4dBgGIAEoCRImChVkaWZmaWN1bHR5X3ZhbHVlX2Zyb20YByABKAVCB7pIBBoCKAASJAoTZGlmZmljdWx0eV92YWx1ZV90bxgIIAEoBUIHukgEGgIoABJFCgtjaGFydF90eXBlcxgJIAMoDjIdLmVudW1zLk11c2ljQ3JlYXRpdmVDaGFydFR5cGVCEbpIDpIBCxgBIgeCAQQQASAAElAKHG11c2ljX2NyZWF0aXZlX2NoYXJ0X3RhZ19pZHMYCiADKAlCKrpIC5IBCBgBIgRyAiABmvQYGE11c2ljQ3JlYXRpdmVDaGFydFRhZzppZBJOChRleGNsdWRlZF9jaGFydF90eXBlcxgLIAMoDjIdLmVudW1zLk11c2ljQ3JlYXRpdmVDaGFydFR5cGVCEbpIDpIBCxgBIgeCAQQQASAAEjMKG3Jvb21fbWVtYmVyX3B1YmxpY191c2VyX2lkcxgMIAMoCUIOukgLkgEIGAEiBHICIAFCXFo5Z2l0aHViLmNvbS9xdWEtdmlzaW9uL3Zpc2lvbi1zZXJ2ZXIvcGtnL3BiL3JwYy9jb21tb25fYXBpqgIeVmlzaW9uLkNvbW1vbi5Qcm90by5BcGkuQ29tbW9uYgZwcm90bzM", [file_buf_validate_validate, file_entity_master_options_master, file_enums_music_creative_chart_text_search_type_gen, file_enums_music_creative_chart_type_gen, file_enums_reset_interval_type_gen, file_rpc_api_common_profile_gen]);
 
 /**
  * @generated from message rpc.api.common.MusicCreativeChartCreatorInfo
@@ -180,7 +47,7 @@ export type MusicCreativeChartCreatorInfo = Message<"rpc.api.common.MusicCreativ
  * Use `create(MusicCreativeChartCreatorInfoSchema)` to create a new message.
  */
 export const MusicCreativeChartCreatorInfoSchema: GenMessage<MusicCreativeChartCreatorInfo> = /*@__PURE__*/
-  messageDesc(file_rpc_api_common_music_creative_chart_gen, 2);
+  messageDesc(file_rpc_api_common_music_creative_chart_gen, 0);
 
 /**
  * @generated from message rpc.api.common.MusicCreativeChartSearchParameter
@@ -240,6 +107,11 @@ export type MusicCreativeChartSearchParameter = Message<"rpc.api.common.MusicCre
    * @generated from field: repeated enums.MusicCreativeChartType excluded_chart_types = 11;
    */
   excludedChartTypes: MusicCreativeChartType[];
+
+  /**
+   * @generated from field: repeated string room_member_public_user_ids = 12;
+   */
+  roomMemberPublicUserIds: string[];
 };
 
 /**
@@ -247,4 +119,4 @@ export type MusicCreativeChartSearchParameter = Message<"rpc.api.common.MusicCre
  * Use `create(MusicCreativeChartSearchParameterSchema)` to create a new message.
  */
 export const MusicCreativeChartSearchParameterSchema: GenMessage<MusicCreativeChartSearchParameter> = /*@__PURE__*/
-  messageDesc(file_rpc_api_common_music_creative_chart_gen, 3);
+  messageDesc(file_rpc_api_common_music_creative_chart_gen, 1);

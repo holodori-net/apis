@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file entity/transaction/user_gacha_button.gen.proto.
  */
 export const file_entity_transaction_user_gacha_button_gen: GenFile = /*@__PURE__*/
-  fileDesc("Ci5lbnRpdHkvdHJhbnNhY3Rpb24vdXNlcl9nYWNoYV9idXR0b24uZ2VuLnByb3RvEhJlbnRpdHkudHJhbnNhY3Rpb24ibgoPVXNlckdhY2hhQnV0dG9uEi8KD2dhY2hhX2J1dHRvbl9pZBgCIAEoCUIWmvQYDkdhY2hhQnV0dG9uOmlksPUYARISCgpkcmF3X2NvdW50GAMgASgFEhYKDmxhc3RfZHJhd190aW1lGAQgASgDQlpaNmdpdGh1Yi5jb20vcXVhLXZpc2lvbi92aXNpb24tc2VydmVyL3BrZy9wYi90cmFuc2FjdGlvbqoCH1Zpc2lvbi5Db21tb24uUHJvdG8uVHJhbnNhY3Rpb25iBnByb3RvMw", [file_entity_master_options_master, file_entity_transaction_options_transaction]);
+  fileDesc("Ci5lbnRpdHkvdHJhbnNhY3Rpb24vdXNlcl9nYWNoYV9idXR0b24uZ2VuLnByb3RvEhJlbnRpdHkudHJhbnNhY3Rpb24igQEKD1VzZXJHYWNoYUJ1dHRvbhIvCg9nYWNoYV9idXR0b25faWQYAiABKAlCFpr0GA5HYWNoYUJ1dHRvbjppZLD1GAESEgoKZHJhd19jb3VudBgDIAEoBRIWCg5sYXN0X2RyYXdfdGltZRgEIAEoAxIRCglyZWFkX3RpbWUYBSABKANCWlo2Z2l0aHViLmNvbS9xdWEtdmlzaW9uL3Zpc2lvbi1zZXJ2ZXIvcGtnL3BiL3RyYW5zYWN0aW9uqgIfVmlzaW9uLkNvbW1vbi5Qcm90by5UcmFuc2FjdGlvbmIGcHJvdG8z", [file_entity_master_options_master, file_entity_transaction_options_transaction]);
 
 /**
  * @generated from message entity.transaction.UserGachaButton
@@ -32,6 +32,11 @@ export type UserGachaButton = Message<"entity.transaction.UserGachaButton"> & {
    * @generated from field: int64 last_draw_time = 4;
    */
   lastDrawTime: bigint;
+
+  /**
+   * @generated from field: int64 read_time = 5;
+   */
+  readTime: bigint;
 };
 
 /**

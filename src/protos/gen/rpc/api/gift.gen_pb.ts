@@ -24,7 +24,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file rpc/api/gift.gen.proto.
  */
 export const file_rpc_api_gift_gen: GenFile = /*@__PURE__*/
-  fileDesc("ChZycGMvYXBpL2dpZnQuZ2VuLnByb3RvEgdycGMuYXBpIrIBCghHaWZ0SXRlbRIPCgdnaWZ0X2lkGAEgASgJEioKDXJlc291cmNlX3R5cGUYAiABKA4yEy5lbnVtcy5SZXNvdXJjZVR5cGUSEwoLcmVzb3VyY2VfaWQYAyABKAkSEAoIcXVhbnRpdHkYBCABKAMSGQoLZGVzY3JpcHRpb24YBSABKAlCBJC4GAESEwoLcG9zdGVkX3RpbWUYBiABKAMSEgoKbGltaXRfdGltZRgHIAEoAyKqAQoPR2lmdFRvcFJlc3BvbnNlEiAKBWl0ZW1zGAEgAygLMhEucnBjLmFwaS5HaWZ0SXRlbRINCgVjb3VudBgCIAEoBRIPCgdpc19uZXh0GAMgASgIEiEKGXVucmVhZF9hbm5vdW5jZW1lbnRfY291bnQYBCABKAUSMgoPY29tbW9uX3Jlc3BvbnNlGI9OIAEoCzIYLnJwYy5hcGkuY29tbW9uLlJlc3BvbnNlIm8KD0dpZnRMaXN0UmVxdWVzdBIXCgZvZmZzZXQYASABKAVCB7pIBBoCKAASMgoJc29ydF90eXBlGAIgASgOMhMuZW51bXMuR2lmdFNvcnRUeXBlQgq6SAeCAQQQASAAEg8KB2lzX2Rlc2MYAyABKAgiiAEKEEdpZnRMaXN0UmVzcG9uc2USIAoFaXRlbXMYASADKAsyES5ycGMuYXBpLkdpZnRJdGVtEg0KBWNvdW50GAIgASgFEg8KB2lzX25leHQYAyABKAgSMgoPY29tbW9uX3Jlc3BvbnNlGI9OIAEoCzIYLnJwYy5hcGkuY29tbW9uLlJlc3BvbnNlIi0KD0dpZnRPcGVuUmVxdWVzdBIaCghnaWZ0X2lkcxgBIAMoCUIIukgFkgECCAEiqQEKEEdpZnRPcGVuUmVzcG9uc2USLQoHcmVzdWx0cxgBIAMoCzIcLnJwYy5hcGkuY29tbW9uLlJld2FyZFJlc3VsdBIXCg9vcGVuZWRfZ2lmdF9pZHMYAiADKAkSGQoRdW5vcGVuZWRfZ2lmdF9pZHMYAyADKAkSMgoPY29tbW9uX3Jlc3BvbnNlGI9OIAEoCzIYLnJwYy5hcGkuY29tbW9uLlJlc3BvbnNlIqUCChdHaWZ0TGlzdEhpc3RvcnlSZXNwb25zZRI/CgVpdGVtcxgBIAMoCzIwLnJwYy5hcGkuR2lmdExpc3RIaXN0b3J5UmVzcG9uc2UuR2lmdEhpc3RvcnlJdGVtEjIKD2NvbW1vbl9yZXNwb25zZRiPTiABKAsyGC5ycGMuYXBpLmNvbW1vbi5SZXNwb25zZRqUAQoPR2lmdEhpc3RvcnlJdGVtEioKDXJlc291cmNlX3R5cGUYASABKA4yEy5lbnVtcy5SZXNvdXJjZVR5cGUSEwoLcmVzb3VyY2VfaWQYAiABKAkSEAoIcXVhbnRpdHkYAyABKAMSGQoLZGVzY3JpcHRpb24YBCABKAlCBJC4GAESEwoLb3BlbmVkX3RpbWUYBSABKAMiVgoRR2lmdENvdW50UmVzcG9uc2USDQoFY291bnQYASABKAUSMgoPY29tbW9uX3Jlc3BvbnNlGI9OIAEoCzIYLnJwYy5hcGkuY29tbW9uLlJlc3BvbnNlMt8DCgRHaWZ0ElMKA1RvcBIWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRoYLnJwYy5hcGkuR2lmdFRvcFJlc3BvbnNlIhrC8xgCGAGC0+STAg4iCS9HaWZ0L1RvcDoBKhJYCgRMaXN0EhgucnBjLmFwaS5HaWZ0TGlzdFJlcXVlc3QaGS5ycGMuYXBpLkdpZnRMaXN0UmVzcG9uc2UiG8LzGAIYAYLT5JMCDyIKL0dpZnQvTGlzdDoBKhJgCgRPcGVuEhgucnBjLmFwaS5HaWZ0T3BlblJlcXVlc3QaGS5ycGMuYXBpLkdpZnRPcGVuUmVzcG9uc2UiI8LzGAIYAcrzGAQKAtoPgtPkkwIPIgovR2lmdC9PcGVuOgEqEmsKC0xpc3RIaXN0b3J5EhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5GiAucnBjLmFwaS5HaWZ0TGlzdEhpc3RvcnlSZXNwb25zZSIiwvMYAhgBgtPkkwIWIhEvR2lmdC9MaXN0SGlzdG9yeToBKhJZCgVDb3VudBIWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRoaLnJwYy5hcGkuR2lmdENvdW50UmVzcG9uc2UiHMLzGAIYAYLT5JMCECILL0dpZnQvQ291bnQ6ASpCTloyZ2l0aHViLmNvbS9xdWEtdmlzaW9uL3Zpc2lvbi1zZXJ2ZXIvcGtnL3BiL3JwYy9hcGmqAhdWaXNpb24uQ29tbW9uLlByb3RvLkFwaWIGcHJvdG8z", [file_buf_validate_validate, file_enums_gift_sort_type_gen, file_enums_resource_type_gen, file_google_api_annotations, file_google_protobuf_empty, file_options_check_option, file_options_zap, file_rpc_api_common_response_gen, file_rpc_api_common_reward_gen]);
+  fileDesc("ChZycGMvYXBpL2dpZnQuZ2VuLnByb3RvEgdycGMuYXBpIrIBCghHaWZ0SXRlbRIPCgdnaWZ0X2lkGAEgASgJEioKDXJlc291cmNlX3R5cGUYAiABKA4yEy5lbnVtcy5SZXNvdXJjZVR5cGUSEwoLcmVzb3VyY2VfaWQYAyABKAkSEAoIcXVhbnRpdHkYBCABKAMSGQoLZGVzY3JpcHRpb24YBSABKAlCBJC4GAESEwoLcG9zdGVkX3RpbWUYBiABKAMSEgoKbGltaXRfdGltZRgHIAEoAyJVCg5HaWZ0VG9wUmVxdWVzdBIyCglzb3J0X3R5cGUYASABKA4yEy5lbnVtcy5HaWZ0U29ydFR5cGVCCrpIB4IBBBABIAASDwoHaXNfZGVzYxgCIAEoCCKqAQoPR2lmdFRvcFJlc3BvbnNlEiAKBWl0ZW1zGAEgAygLMhEucnBjLmFwaS5HaWZ0SXRlbRINCgVjb3VudBgCIAEoBRIPCgdpc19uZXh0GAMgASgIEiEKGXVucmVhZF9hbm5vdW5jZW1lbnRfY291bnQYBCABKAUSMgoPY29tbW9uX3Jlc3BvbnNlGI9OIAEoCzIYLnJwYy5hcGkuY29tbW9uLlJlc3BvbnNlIm8KD0dpZnRMaXN0UmVxdWVzdBIXCgZvZmZzZXQYASABKAVCB7pIBBoCKAASMgoJc29ydF90eXBlGAIgASgOMhMuZW51bXMuR2lmdFNvcnRUeXBlQgq6SAeCAQQQASAAEg8KB2lzX2Rlc2MYAyABKAgiiAEKEEdpZnRMaXN0UmVzcG9uc2USIAoFaXRlbXMYASADKAsyES5ycGMuYXBpLkdpZnRJdGVtEg0KBWNvdW50GAIgASgFEg8KB2lzX25leHQYAyABKAgSMgoPY29tbW9uX3Jlc3BvbnNlGI9OIAEoCzIYLnJwYy5hcGkuY29tbW9uLlJlc3BvbnNlIi0KD0dpZnRPcGVuUmVxdWVzdBIaCghnaWZ0X2lkcxgBIAMoCUIIukgFkgECCAEiqQEKEEdpZnRPcGVuUmVzcG9uc2USLQoHcmVzdWx0cxgBIAMoCzIcLnJwYy5hcGkuY29tbW9uLlJld2FyZFJlc3VsdBIXCg9vcGVuZWRfZ2lmdF9pZHMYAiADKAkSGQoRdW5vcGVuZWRfZ2lmdF9pZHMYAyADKAkSMgoPY29tbW9uX3Jlc3BvbnNlGI9OIAEoCzIYLnJwYy5hcGkuY29tbW9uLlJlc3BvbnNlIqUCChdHaWZ0TGlzdEhpc3RvcnlSZXNwb25zZRI/CgVpdGVtcxgBIAMoCzIwLnJwYy5hcGkuR2lmdExpc3RIaXN0b3J5UmVzcG9uc2UuR2lmdEhpc3RvcnlJdGVtEjIKD2NvbW1vbl9yZXNwb25zZRiPTiABKAsyGC5ycGMuYXBpLmNvbW1vbi5SZXNwb25zZRqUAQoPR2lmdEhpc3RvcnlJdGVtEioKDXJlc291cmNlX3R5cGUYASABKA4yEy5lbnVtcy5SZXNvdXJjZVR5cGUSEwoLcmVzb3VyY2VfaWQYAiABKAkSEAoIcXVhbnRpdHkYAyABKAMSGQoLZGVzY3JpcHRpb24YBCABKAlCBJC4GAESEwoLb3BlbmVkX3RpbWUYBSABKAMiVgoRR2lmdENvdW50UmVzcG9uc2USDQoFY291bnQYASABKAUSMgoPY29tbW9uX3Jlc3BvbnNlGI9OIAEoCzIYLnJwYy5hcGkuY29tbW9uLlJlc3BvbnNlMuADCgRHaWZ0ElQKA1RvcBIXLnJwYy5hcGkuR2lmdFRvcFJlcXVlc3QaGC5ycGMuYXBpLkdpZnRUb3BSZXNwb25zZSIawvMYAhgBgtPkkwIOIgkvR2lmdC9Ub3A6ASoSWAoETGlzdBIYLnJwYy5hcGkuR2lmdExpc3RSZXF1ZXN0GhkucnBjLmFwaS5HaWZ0TGlzdFJlc3BvbnNlIhvC8xgCGAGC0+STAg8iCi9HaWZ0L0xpc3Q6ASoSYAoET3BlbhIYLnJwYy5hcGkuR2lmdE9wZW5SZXF1ZXN0GhkucnBjLmFwaS5HaWZ0T3BlblJlc3BvbnNlIiPC8xgCGAHK8xgECgLaD4LT5JMCDyIKL0dpZnQvT3BlbjoBKhJrCgtMaXN0SGlzdG9yeRIWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRogLnJwYy5hcGkuR2lmdExpc3RIaXN0b3J5UmVzcG9uc2UiIsLzGAIYAYLT5JMCFiIRL0dpZnQvTGlzdEhpc3Rvcnk6ASoSWQoFQ291bnQSFi5nb29nbGUucHJvdG9idWYuRW1wdHkaGi5ycGMuYXBpLkdpZnRDb3VudFJlc3BvbnNlIhzC8xgCGAGC0+STAhAiCy9HaWZ0L0NvdW50OgEqQk5aMmdpdGh1Yi5jb20vcXVhLXZpc2lvbi92aXNpb24tc2VydmVyL3BrZy9wYi9ycGMvYXBpqgIXVmlzaW9uLkNvbW1vbi5Qcm90by5BcGliBnByb3RvMw", [file_buf_validate_validate, file_enums_gift_sort_type_gen, file_enums_resource_type_gen, file_google_api_annotations, file_google_protobuf_empty, file_options_check_option, file_options_zap, file_rpc_api_common_response_gen, file_rpc_api_common_reward_gen]);
 
 /**
  * @generated from message rpc.api.GiftItem
@@ -74,6 +74,28 @@ export const GiftItemSchema: GenMessage<GiftItem> = /*@__PURE__*/
   messageDesc(file_rpc_api_gift_gen, 0);
 
 /**
+ * @generated from message rpc.api.GiftTopRequest
+ */
+export type GiftTopRequest = Message<"rpc.api.GiftTopRequest"> & {
+  /**
+   * @generated from field: enums.GiftSortType sort_type = 1;
+   */
+  sortType: GiftSortType;
+
+  /**
+   * @generated from field: bool is_desc = 2;
+   */
+  isDesc: boolean;
+};
+
+/**
+ * Describes the message rpc.api.GiftTopRequest.
+ * Use `create(GiftTopRequestSchema)` to create a new message.
+ */
+export const GiftTopRequestSchema: GenMessage<GiftTopRequest> = /*@__PURE__*/
+  messageDesc(file_rpc_api_gift_gen, 1);
+
+/**
  * @generated from message rpc.api.GiftTopResponse
  */
 export type GiftTopResponse = Message<"rpc.api.GiftTopResponse"> & {
@@ -108,7 +130,7 @@ export type GiftTopResponse = Message<"rpc.api.GiftTopResponse"> & {
  * Use `create(GiftTopResponseSchema)` to create a new message.
  */
 export const GiftTopResponseSchema: GenMessage<GiftTopResponse> = /*@__PURE__*/
-  messageDesc(file_rpc_api_gift_gen, 1);
+  messageDesc(file_rpc_api_gift_gen, 2);
 
 /**
  * @generated from message rpc.api.GiftListRequest
@@ -135,7 +157,7 @@ export type GiftListRequest = Message<"rpc.api.GiftListRequest"> & {
  * Use `create(GiftListRequestSchema)` to create a new message.
  */
 export const GiftListRequestSchema: GenMessage<GiftListRequest> = /*@__PURE__*/
-  messageDesc(file_rpc_api_gift_gen, 2);
+  messageDesc(file_rpc_api_gift_gen, 3);
 
 /**
  * @generated from message rpc.api.GiftListResponse
@@ -167,7 +189,7 @@ export type GiftListResponse = Message<"rpc.api.GiftListResponse"> & {
  * Use `create(GiftListResponseSchema)` to create a new message.
  */
 export const GiftListResponseSchema: GenMessage<GiftListResponse> = /*@__PURE__*/
-  messageDesc(file_rpc_api_gift_gen, 3);
+  messageDesc(file_rpc_api_gift_gen, 4);
 
 /**
  * @generated from message rpc.api.GiftOpenRequest
@@ -184,7 +206,7 @@ export type GiftOpenRequest = Message<"rpc.api.GiftOpenRequest"> & {
  * Use `create(GiftOpenRequestSchema)` to create a new message.
  */
 export const GiftOpenRequestSchema: GenMessage<GiftOpenRequest> = /*@__PURE__*/
-  messageDesc(file_rpc_api_gift_gen, 4);
+  messageDesc(file_rpc_api_gift_gen, 5);
 
 /**
  * @generated from message rpc.api.GiftOpenResponse
@@ -216,7 +238,7 @@ export type GiftOpenResponse = Message<"rpc.api.GiftOpenResponse"> & {
  * Use `create(GiftOpenResponseSchema)` to create a new message.
  */
 export const GiftOpenResponseSchema: GenMessage<GiftOpenResponse> = /*@__PURE__*/
-  messageDesc(file_rpc_api_gift_gen, 5);
+  messageDesc(file_rpc_api_gift_gen, 6);
 
 /**
  * @generated from message rpc.api.GiftListHistoryResponse
@@ -238,7 +260,7 @@ export type GiftListHistoryResponse = Message<"rpc.api.GiftListHistoryResponse">
  * Use `create(GiftListHistoryResponseSchema)` to create a new message.
  */
 export const GiftListHistoryResponseSchema: GenMessage<GiftListHistoryResponse> = /*@__PURE__*/
-  messageDesc(file_rpc_api_gift_gen, 6);
+  messageDesc(file_rpc_api_gift_gen, 7);
 
 /**
  * @generated from message rpc.api.GiftListHistoryResponse.GiftHistoryItem
@@ -275,7 +297,7 @@ export type GiftListHistoryResponse_GiftHistoryItem = Message<"rpc.api.GiftListH
  * Use `create(GiftListHistoryResponse_GiftHistoryItemSchema)` to create a new message.
  */
 export const GiftListHistoryResponse_GiftHistoryItemSchema: GenMessage<GiftListHistoryResponse_GiftHistoryItem> = /*@__PURE__*/
-  messageDesc(file_rpc_api_gift_gen, 6, 0);
+  messageDesc(file_rpc_api_gift_gen, 7, 0);
 
 /**
  * @generated from message rpc.api.GiftCountResponse
@@ -297,7 +319,7 @@ export type GiftCountResponse = Message<"rpc.api.GiftCountResponse"> & {
  * Use `create(GiftCountResponseSchema)` to create a new message.
  */
 export const GiftCountResponseSchema: GenMessage<GiftCountResponse> = /*@__PURE__*/
-  messageDesc(file_rpc_api_gift_gen, 7);
+  messageDesc(file_rpc_api_gift_gen, 8);
 
 /**
  * @generated from service rpc.api.Gift
@@ -308,7 +330,7 @@ export const Gift: GenService<{
    */
   top: {
     methodKind: "unary";
-    input: typeof EmptySchema;
+    input: typeof GiftTopRequestSchema;
     output: typeof GiftTopResponseSchema;
   },
   /**

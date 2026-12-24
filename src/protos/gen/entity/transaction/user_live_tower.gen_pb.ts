@@ -14,7 +14,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file entity/transaction/user_live_tower.gen.proto.
  */
 export const file_entity_transaction_user_live_tower_gen: GenFile = /*@__PURE__*/
-  fileDesc("CixlbnRpdHkvdHJhbnNhY3Rpb24vdXNlcl9saXZlX3Rvd2VyLmdlbi5wcm90bxISZW50aXR5LnRyYW5zYWN0aW9uIqEBCg1Vc2VyTGl2ZVRvd2VyEisKDWxpdmVfdG93ZXJfaWQYAiABKAlCFJr0GAxMaXZlVG93ZXI6aWSw9RgBEhwKFGNsZWFyZWRfc3RhZ2VfbnVtYmVyGAMgASgFEkUKIWxhc3RfcGxheWVkX211c2ljX2RpZmZpY3VsdHlfdHlwZRgEIAEoDjIaLmVudW1zLk11c2ljRGlmZmljdWx0eVR5cGVCWlo2Z2l0aHViLmNvbS9xdWEtdmlzaW9uL3Zpc2lvbi1zZXJ2ZXIvcGtnL3BiL3RyYW5zYWN0aW9uqgIfVmlzaW9uLkNvbW1vbi5Qcm90by5UcmFuc2FjdGlvbmIGcHJvdG8z", [file_entity_master_options_master, file_entity_transaction_options_transaction, file_enums_music_difficulty_type_gen]);
+  fileDesc("CixlbnRpdHkvdHJhbnNhY3Rpb24vdXNlcl9saXZlX3Rvd2VyLmdlbi5wcm90bxISZW50aXR5LnRyYW5zYWN0aW9uIsQBCg1Vc2VyTGl2ZVRvd2VyEisKDWxpdmVfdG93ZXJfaWQYAiABKAlCFJr0GAxMaXZlVG93ZXI6aWSw9RgBEhwKFGNsZWFyZWRfc3RhZ2VfbnVtYmVyGAMgASgFEkUKIWxhc3RfcGxheWVkX211c2ljX2RpZmZpY3VsdHlfdHlwZRgEIAEoDjIaLmVudW1zLk11c2ljRGlmZmljdWx0eVR5cGUSIQoZY2xlYXJlZF9leHRyYV9zdGFnZV9sZXZlbBgFIAEoBUJaWjZnaXRodWIuY29tL3F1YS12aXNpb24vdmlzaW9uLXNlcnZlci9wa2cvcGIvdHJhbnNhY3Rpb26qAh9WaXNpb24uQ29tbW9uLlByb3RvLlRyYW5zYWN0aW9uYgZwcm90bzM", [file_entity_master_options_master, file_entity_transaction_options_transaction, file_enums_music_difficulty_type_gen]);
 
 /**
  * @generated from message entity.transaction.UserLiveTower
@@ -34,6 +34,11 @@ export type UserLiveTower = Message<"entity.transaction.UserLiveTower"> & {
    * @generated from field: enums.MusicDifficultyType last_played_music_difficulty_type = 4;
    */
   lastPlayedMusicDifficultyType: MusicDifficultyType;
+
+  /**
+   * @generated from field: int32 cleared_extra_stage_level = 5;
+   */
+  clearedExtraStageLevel: number;
 };
 
 /**

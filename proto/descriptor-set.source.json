@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "holodori-net/android-protos",
-  "commit": "571bde69d60210e76ca723ecdcf326f2fdd96a1b",
-  "versionName": "1.3.1",
-  "versionCode": 1795686214,
-  "sha256": "397d8301fbc6fe7f2f826c48f6259364ef3773145e18dd94a716e4b7a2fd546b"
+  "commit": "362be204ff3637cc1cf0110bcdc070b8fde50586",
+  "versionName": "1.3.100",
+  "versionCode": 1797480488,
+  "sha256": "4c36d6ca686a043f368fb2fa23064fd8af81da2483492b29acca891ec26eab98"
 }
