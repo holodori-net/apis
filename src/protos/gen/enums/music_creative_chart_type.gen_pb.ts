@@ -9,7 +9,7 @@ import { enumDesc, fileDesc } from "@bufbuild/protobuf/codegenv2";
  * Describes the file enums/music_creative_chart_type.gen.proto.
  */
 export const file_enums_music_creative_chart_type_gen: GenFile = /*@__PURE__*/
-  fileDesc("CillbnVtcy9tdXNpY19jcmVhdGl2ZV9jaGFydF90eXBlLmdlbi5wcm90bxIFZW51bXMqlgEKFk11c2ljQ3JlYXRpdmVDaGFydFR5cGUSJQohTVVTSUNfQ1JFQVRJVkVfQ0hBUlRfVFlQRV9VTktOT1dOEAASKgomTVVTSUNfQ1JFQVRJVkVfQ0hBUlRfVFlQRV9NVUxUSV9GSU5HRVIQARIpCiVNVVNJQ19DUkVBVElWRV9DSEFSVF9UWVBFX0RBTUFHRV9OT1RFEAJCUVozZ2l0aHViLmNvbS9xdWEtdmlzaW9uL3Zpc2lvbi1zZXJ2ZXIvcGtnL2RvbWFpbi9lbnVtqgIZVmlzaW9uLkNvbW1vbi5Qcm90by5FbnVtc2IGcHJvdG8z");
+  fileDesc("CillbnVtcy9tdXNpY19jcmVhdGl2ZV9jaGFydF90eXBlLmdlbi5wcm90bxIFZW51bXMq0gEKFk11c2ljQ3JlYXRpdmVDaGFydFR5cGUSJQohTVVTSUNfQ1JFQVRJVkVfQ0hBUlRfVFlQRV9VTktOT1dOEAASKgomTVVTSUNfQ1JFQVRJVkVfQ0hBUlRfVFlQRV9NVUxUSV9GSU5HRVIQARIpCiVNVVNJQ19DUkVBVElWRV9DSEFSVF9UWVBFX0RBTUFHRV9OT1RFEAISOgo2TVVTSUNfQ1JFQVRJVkVfQ0hBUlRfVFlQRV9OT1RFX1NQRUVEX01VTFRJUExJRVJfQ0hBTkdFEANCUVozZ2l0aHViLmNvbS9xdWEtdmlzaW9uL3Zpc2lvbi1zZXJ2ZXIvcGtnL2RvbWFpbi9lbnVtqgIZVmlzaW9uLkNvbW1vbi5Qcm90by5FbnVtc2IGcHJvdG8z");
 
 /**
  * @generated from enum enums.MusicCreativeChartType
@@ -29,6 +29,11 @@ export enum MusicCreativeChartType {
    * @generated from enum value: MUSIC_CREATIVE_CHART_TYPE_DAMAGE_NOTE = 2;
    */
   DAMAGE_NOTE = 2,
+
+  /**
+   * @generated from enum value: MUSIC_CREATIVE_CHART_TYPE_NOTE_SPEED_MULTIPLIER_CHANGE = 3;
+   */
+  NOTE_SPEED_MULTIPLIER_CHANGE = 3,
 }
 
 /**
